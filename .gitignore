@@ -1,0 +1,22 @@
+# Android and Gradle build output
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+
+# Local machine files
+/local.properties
+.agent-check.sh
+.idea/
+.DS_Store
+
+# Local archives and duplicate APK copy
+/*.zip
+/dist/
+
+# Temporary push key
+/.deploy-key/
